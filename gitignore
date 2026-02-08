@@ -1,0 +1,51 @@
+# Credentials and Secrets
+*.pem
+*.key
+*.ppk
+config.inc.php
+passwords.txt
+secrets/
+
+# AWS specific
+.aws/
+*.tfstate
+*.tfstate.backup
+
+# Logs
+*.log
+logs/
+*.json.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+cowrie-env/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+temp/
+tmp/
+
+# Sensitive data
+*.pcap
+*.cap
+honeypot-data/
+attack-data/
